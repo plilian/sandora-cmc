@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --color-brand-50: #eef3ff;
+  --color-brand-100: #dfe8ff;
+  --color-brand-200: #c3d3ff;
+  --color-brand-500: #2f62f5;
+  --color-brand-600: #1652f0;
+  --color-brand-700: #0f40c4;
+  --color-brand-800: #0d3398;
+
+  --color-ink: #0b1220;
+  --color-ink-2: #2b3445;
+  --color-muted: #5b6475;
+  --color-subtle: #8a93a3;
+  --color-line: #e6e9f0;
+  --color-line-2: #d6dbe5;
+  --color-surface: #f7f8fb;
+  --color-surface-2: #f1f4fa;
+
+  --color-ok: #12804a;
+  --color-ok-bg: #e9f8ef;
+  --color-bad: #c62f2f;
+  --color-bad-bg: #fdecec;
+  --color-warn: #9a6200;
+  --color-warn-bg: #fff4dc;
+  --color-agent: #5b3fe0;
+  --color-agent-bg: #f1edff;
+  --color-tool: #0b8a5c;
+  --color-tool-bg: #e6f7ef;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-600);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+/* Everything that does something shows the hand cursor (Tailwind v4 no longer does this for buttons). */
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"],
+  [role="option"],
+  [role="menuitem"],
+  a[href],
+  summary,
+  select:not(:disabled),
+  label[for],
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  input[type="range"]:not(:disabled),
+  input[type="file"]:not(:disabled) {
+    cursor: pointer;
+  }
+  button:disabled,
+  [aria-disabled="true"],
+  select:disabled {
+    cursor: not-allowed;
+  }
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* The navigation bar creeps towards the end while the next page loads. */
+@keyframes nav-progress {
+  0% { width: 0; }
+  15% { width: 35%; }
+  60% { width: 70%; }
+  100% { width: 92%; }
+}
+.nav-progress {
+  width: 60%;
+  animation: nav-progress 6s cubic-bezier(0.1, 0.7, 0.2, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

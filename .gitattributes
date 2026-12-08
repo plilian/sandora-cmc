@@ -1,0 +1,8 @@
+# Normalize line endings: LF everywhere (the server scripts must stay LF), CRLF only for Windows batch files.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.webp binary
+*.jpg binary
+*.ico binary
+*.woff2 binary

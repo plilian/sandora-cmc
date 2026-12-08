@@ -1,0 +1,32 @@
+# Local stack: PostgreSQL + Sandora.  docker compose up --build  →  http://localhost:3000
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: sandora
+      POSTGRES_PASSWORD: sandora
+      POSTGRES_DB: sandora
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sandora"]
+      interval: 3s
+      retries: 20
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    ports: ["3000:3000"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgres://sandora:sandora@db:5432/sandora
+      APP_URL: http://localhost:3000
+      # Set a real secret in .env for anything beyond local use.
+      SESSION_SECRET: ${SESSION_SECRET:-local-compose-session-secret-change-me-0123456789}
+
+volumes:
+  pgdata:
