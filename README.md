@@ -18,6 +18,7 @@
 
 <p align="center">
   <a href="https://sandora.parhamlilian.com"><b>Live demo</b></a> ·
+  <a href="https://youtu.be/1OSl3wNvhSk"><b>Demo video</b></a> ·
   <a href="#see-it-run">See it run</a> ·
   <a href="#built-on-coinmarketcap">Built on CoinMarketCap</a> ·
   <a href="#how-it-works">How it works</a> ·
@@ -38,7 +39,7 @@ creators only for validated delivery, with a receipt. Built for **Build with CMC
 ## See it run
 
 **Try it:** [sandora.parhamlilian.com](https://sandora.parhamlilian.com). No sign-up needed: a guest session with simulated credit starts
-automatically. Payments are simulated; nothing is charged.
+automatically. Payments are simulated; nothing is charged. **Watch:** [the 30-second demo video](https://youtu.be/1OSl3wNvhSk).
 
 Real screens from a run on **live CoinMarketCap data** with **Google Gemini** as the orchestrator's model (7 December 2026, free Basic CMC key,
 free Gemini key). Nothing here is mocked up.

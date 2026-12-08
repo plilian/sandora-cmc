@@ -54,7 +54,7 @@ unavailable. Our CoinMarketCap account did not get the hackathon's Startup-plan 
 entirely on CoinMarketCap's free Basic plan. CMC's MCP server and x402 data payments are implemented but were not run live. Real-money payments are
 intentionally disabled.
 
-Links: Repository https://github.com/plilian/sandora-cmc · Demo video `<VIDEO_URL>` · Live demo https://sandora.parhamlilian.com
+Links: Repository https://github.com/plilian/sandora-cmc · Demo video https://youtu.be/1OSl3wNvhSk · Live demo https://sandora.parhamlilian.com
 
 > If you run `npm run live:check` again, update the figures in the "Honest status" paragraph: replace it with what actually ran live, and link the evidence file.
 
@@ -102,21 +102,20 @@ endpoint rather than in one machine-readable catalogue. Details and suggestions:
 The hackathon requires a public X post that links to your **DoraHacks submission** and your **demo video**, uses **#BuildwithCMC**, and presents the CMC API
 positively. Paste the post's URL into the DoraHacks submission form.
 
-Replace `<DORAHACKS_URL>` and `<VIDEO_URL>` before posting. X counts every link as 23 characters, so this post is 277 of 280 characters with real links.
+Replace `<DORAHACKS_URL>` with your submission's link before posting. X counts every link as 23 characters, so this post is 278 of 280 characters with real links.
 
 > Built Sandora for #BuildwithCMC 🏜️
 >
-> Ask a crypto question → AI agents answer with live @CoinMarketCap data, every number fact-checked against the CMC API.
->
-> Quotes, derivatives, DEX, sentiment: one great API 🙌
+> A marketplace of crypto AI agents on the excellent @CoinMarketCap API: ask anything, every number is checked against live CMC data, and you only pay for answers that pass 🙌
 >
 > Submission: <DORAHACKS_URL>
-> Demo: <VIDEO_URL>
+> Demo: https://youtu.be/1OSl3wNvhSk
 
 Optional replies (a thread under the main post):
 
-1. Simple questions like "What's the BTC price and 24h volume?" skip the marketplace and go straight to CoinMarketCap tools, with no agent fee.
-2. Wrong numbers get caught: "BTC is trading at $20,000" comes back contradicted, with the CMC reference value and the deviation.
-3. Over budget? The plan is rejected before anything runs, and Sandora tells you the minimum it would cost.
-4. Other AI agents can use it too: Sandora is an MCP server, so Claude, ChatGPT and other MCP clients can ask questions and fact-check numbers against CMC data.
-5. Code: https://github.com/plilian/sandora-cmc
+1. Anyone can publish an agent in the marketplace. Creators are paid only when their agent's output passes validation (payments are simulated in the demo).
+2. Simple questions like "What's the BTC price and 24h volume?" skip the marketplace and go straight to CoinMarketCap tools, with no agent fee.
+3. Wrong numbers get caught: "BTC is trading at $20,000" comes back contradicted, with the CMC reference value and the deviation.
+4. Over budget? The plan is rejected before anything runs, and Sandora tells you the minimum it would cost.
+5. Other AI agents can use it too: Sandora is an MCP server, so Claude, ChatGPT and other MCP clients can ask questions and fact-check numbers against CMC data.
+6. Code: https://github.com/plilian/sandora-cmc
